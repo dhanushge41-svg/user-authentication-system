@@ -1,0 +1,10 @@
+{% extends 'main.html' %}
+
+{% block abc %}
+<center>
+<h1>trash page</h1><br><br><br><br>
+{% for i in data %}
+<h3>{{i.title}} : {{i.desc}}</h3>
+{% endfor %}
+</center>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'main.html' %}
+
+{% block abc %}
+<center>
+<h1>add page</h1><br><br><br><br>
+<form action="" method="POST">
+    {% csrf_token %}
+    <label for="">title:</label>
+    <input type="text" name="title"> <br><br>
+    <label for="">desc:</label>
+    <input type="text" name="desc"> <br><br>
+    <label for="">number:</label>
+    <input type="text" name="number"> <br><br>
+    <button type="submit">submit</button>
+</form>
+</center>
+{% endblock %}
